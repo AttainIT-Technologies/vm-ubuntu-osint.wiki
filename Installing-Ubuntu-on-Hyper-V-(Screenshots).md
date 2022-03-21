@@ -13,3 +13,14 @@
 ![2022-03-20 10_00_03-Hyper-V Manager](https://user-images.githubusercontent.com/13395079/159358647-5c2afdde-e012-4310-8737-b30f65641a05.png)
 ![2022-03-20 10_00_26-Settings for OSINT on ALICE](https://user-images.githubusercontent.com/13395079/159358658-f35cbddc-50ab-4739-b4be-fc7ba7fd1772.png)
 
+# Ubuntu Installation and Configuration
+![2022-03-20 10_03_35-OSINT on ALICE - Virtual Machine Connection](https://user-images.githubusercontent.com/13395079/159358901-7b734f0d-698a-449f-b4f1-7b45e7e241a8.png)
+![2022-03-20 10_04_05-OSINT on ALICE - Virtual Machine Connection](https://user-images.githubusercontent.com/13395079/159358948-76ccfe94-cfa2-4dac-832e-fc02017b5145.png)
+![2022-03-20 10_04_27-OSINT on ALICE - Virtual Machine Connection](https://user-images.githubusercontent.com/13395079/159358985-49df7b55-cc83-4fb8-b4e1-49826905a880.png)
+![2022-03-20 10_04_39-OSINT on ALICE - Virtual Machine Connection](https://user-images.githubusercontent.com/13395079/159358995-f39dcf32-9622-4882-958c-8720f1d3c1de.png)
+![2022-03-20 10_04_51-OSINT on ALICE - Virtual Machine Connection](https://user-images.githubusercontent.com/13395079/159359008-4c7d7c52-28cb-443b-b6a3-01c137df3cef.png)
+![2022-03-20 10_05_03-OSINT on ALICE - Virtual Machine Connection](https://user-images.githubusercontent.com/13395079/159359050-7a51ad55-b822-4991-83bb-907b44a1dc38.png)
+![2022-03-20 10_05_29-OSINT on ALICE - Virtual Machine Connection](https://user-images.githubusercontent.com/13395079/159359064-c09949c5-7890-4444-9bca-319150c084c0.png)
+![2022-03-20 10_09_30-OSINT on ALICE - Virtual Machine Connection](https://user-images.githubusercontent.com/13395079/159359075-0a30b2ac-67b2-4bcb-ba76-3659f40b5a3a.png)
+![2022-03-20 10_10_25-OSINT on ALICE - Virtual Machine Connection](https://user-images.githubusercontent.com/13395079/159359084-492afc18-c5cb-4ceb-9abb-d38ec06b0bc9.png)
+
